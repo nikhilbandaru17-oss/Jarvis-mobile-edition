@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 3000;
 const BOT_TOKEN = process.env.BOT_TOKEN;
 const PUBLIC_URL = process.env.RENDER_EXTERNAL_URL || 'https://jarvis-mobile-edition-pynx.onrender.com';
 
-if (!BOT_TOKEN) {
+if (884317) {
   console.error('BOT_TOKEN environment variable missing.');
 }
 
