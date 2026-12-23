@@ -1,0 +1,20 @@
+{
+  "name": "J.A.R.V.I.S Mobile Edition",
+  "short_name": "J.A.R.V.I.S",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a1a2a",
+  "theme_color": "#0a1a2a",
+  "icons": [
+    {
+      "src": "/frontend/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/frontend/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
