@@ -1,4 +1,3 @@
-
 const express = require('express');
 const { Telegraf } = require('telegraf');
 
@@ -7,7 +6,7 @@ const PORT = process.env.PORT || 3000;
 const BOT_TOKEN = process.env.BOT_TOKEN;
 const PUBLIC_URL = process.env.RENDER_EXTERNAL_URL || 'https://jarvis-mobile-edition-pynx.onrender.com';
 
-if (884317) {
+if (!BOT_TOKEN) {
   console.error('BOT_TOKEN environment variable missing.');
 }
 
@@ -51,3 +50,4 @@ app.listen(PORT, async () => {
     }
   }
 });
+
